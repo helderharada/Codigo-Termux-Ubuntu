@@ -55,3 +55,13 @@ parar-desktop
 ## Licença
 
 MIT License
+
+# Screenshots
+
+## Termux
+
+![Termux](screenshots/termux.png)
+
+## Desktop XFCE
+
+![Desktop](screenshots/desktop.png)
